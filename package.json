@@ -1,0 +1,50 @@
+{
+  "name": "medical-records-dapp",
+  "version": "1.0.0",
+  "description": "安全的电子病历管理去中心化应用",
+  "main": "index.js",
+  "scripts": {
+    "check": "node scripts/check-config.js",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js --network hardhat",
+    "deploy:sepolia": "hardhat run scripts/deploy-multi-chain.js --network sepolia",
+    "deploy:goerli": "hardhat run scripts/deploy-multi-chain.js --network goerli",
+    "deploy:mumbai": "hardhat run scripts/deploy-multi-chain.js --network mumbai",
+    "deploy:amoy": "hardhat run scripts/deploy-multi-chain.js --network amoy",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network mainnet",
+    "deploy:polygon": "hardhat run scripts/deploy.js --network polygon",
+    "deploy:aws": "hardhat run scripts/deploy-multi-chain.js --network aws",
+    "deploy:azure": "hardhat run scripts/deploy-multi-chain.js --network azure",
+    "verify:sepolia": "hardhat verify --network sepolia",
+    "verify:goerli": "hardhat verify --network goerli",
+    "verify:mumbai": "hardhat verify --network mumbai",
+    "verify:mainnet": "hardhat verify --network mainnet",
+    "node": "hardhat node",
+    "clean": "hardhat clean",
+    "frontend": "cd frontend && npm start",
+    "frontend:build": "cd frontend && npm run build",
+    "frontend:install": "cd frontend && npm install"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "medical-records",
+    "healthcare",
+    "dapp",
+    "smart-contracts"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "chai": "^4.3.7",
+    "hardhat": "^2.17.0",
+    "hardhat-gas-reporter": "^1.0.9"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.7.1"
+  }
+}

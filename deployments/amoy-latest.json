@@ -1,0 +1,11 @@
+{
+  "network": "amoy",
+  "chainId": "80002",
+  "deployer": "0x5ce38CfB6698c437d76436DF6d5f30355FDE6a8c",
+  "timestamp": "2025-11-25T05:29:25.692Z",
+  "contracts": {
+    "MedicalRecords": "0x0DC343B4A3D35f1fec010F10B438b1926Fc065f3",
+    "ConsentManagement": "0xEbD0592605216e0fF123C2d7874885104309984C",
+    "AuditLog": "0xE28bB4A3fBF6177679d3859171b3cF0c5879E0f0"
+  }
+}

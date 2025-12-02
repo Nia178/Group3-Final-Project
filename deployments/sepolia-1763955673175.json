@@ -1,0 +1,20 @@
+{
+  "network": "sepolia",
+  "chainId": "11155111",
+  "deployer": "0x5ce38CfB6698c437d76436DF6d5f30355FDE6a8c",
+  "timestamp": "2025-11-24T03:41:13.175Z",
+  "contracts": {
+    "MedicalRecords": {
+      "address": "0x694920d88cC8E626219171DaeE6eF70E87db0d27",
+      "constructorArgs": []
+    },
+    "ConsentManagement": {
+      "address": "0xEf35e6775C0333712C27E22078DC221e63dbbAEf",
+      "constructorArgs": []
+    },
+    "AuditLog": {
+      "address": "0xaEe40D1AF68115b1D10d145b013D7AAefc50bfaA",
+      "constructorArgs": []
+    }
+  }
+}
